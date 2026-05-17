@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+outputs*/
+kaggle/output*/
+kaggle/dataset/data.txt
+ui/logs/
+
+.env
+.venv/
+venv/

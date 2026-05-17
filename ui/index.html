@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CVAE Date Generator</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="workspace">
+        <aside class="controls" aria-label="Generation controls">
+          <div class="brand">
+            <div>
+              <h1>CVAE Date Generator</h1>
+              <p id="deviceLine">Loading model status...</p>
+            </div>
+          </div>
+
+          <form id="generatorForm">
+            <label>
+              Weekday
+              <select id="weekday" name="weekday"></select>
+            </label>
+
+            <label>
+              Month
+              <select id="month" name="month"></select>
+            </label>
+
+            <label>
+              Leap Year
+              <select id="leap" name="leap"></select>
+            </label>
+
+            <label>
+              Decade
+              <select id="decade" name="decade"></select>
+            </label>
+
+            <div class="row">
+              <label>
+                Samples
+                <input id="count" name="count" type="number" min="1" max="50" value="8" />
+              </label>
+              <label>
+                Attempts
+                <input id="maxAttempts" name="max_attempts" type="number" min="0" max="5000" value="512" />
+              </label>
+            </div>
+
+            <label class="switch">
+              <input id="strict" name="strict" type="checkbox" checked />
+              <span>Strict validation</span>
+            </label>
+
+            <button type="submit">Generate Dates</button>
+          </form>
+        </aside>
+
+        <section class="results" aria-label="Generation results">
+          <div class="toolbar">
+            <div>
+              <h2 id="conditionTitle">[THU] [NOV] [False] [217]</h2>
+              <p id="summaryLine">Pick conditions and generate model samples.</p>
+            </div>
+            <button id="quickExample" type="button">Example</button>
+          </div>
+
+          <div class="metrics" id="metrics"></div>
+          <div class="resultGrid" id="resultGrid"></div>
+          <pre class="raw" id="rawOutput"></pre>
+        </section>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
+

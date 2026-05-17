@@ -1,0 +1,16 @@
+{
+  "id": "hossamamir/cvae-date-generator",
+  "title": "CVAE Date Generator",
+  "code_file": "train_kaggle.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "enable_internet": false,
+  "dataset_sources": [
+    "hossamamir/cvae-date-data"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}
